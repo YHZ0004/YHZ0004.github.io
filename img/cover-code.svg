@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e4e6e"/>
+      <stop offset="100%" stop-color="#3d8aa8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <g fill="#ffffff" fill-opacity="0.1" font-family="Consolas, monospace" font-size="34">
+    <text x="90" y="110">&lt;/&gt;</text>
+    <text x="620" y="360">{ }</text>
+  </g>
+  <text x="400" y="230" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="700" fill="#ffffff">工具赋能</text>
+  <text x="400" y="290" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#e6f4fa">用 Python 让重复劳动自动化</text>
+</svg>

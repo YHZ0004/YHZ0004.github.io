@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97a3a"/>
+      <stop offset="100%" stop-color="#f0b36a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <circle cx="660" cy="90" r="140" fill="#ffffff" fill-opacity="0.12"/>
+  <path d="M 120 310 Q 280 210 440 300 T 720 250" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="4"/>
+  <text x="400" y="230" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="46" font-weight="700" fill="#ffffff">劳动纪实</text>
+  <text x="400" y="290" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#fff6ec">在动手与思考之间理解价值</text>
+</svg>

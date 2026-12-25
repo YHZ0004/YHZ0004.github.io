@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" width="1600" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f3a5f"/>
+      <stop offset="55%" stop-color="#2c5f7c"/>
+      <stop offset="100%" stop-color="#c47f3f"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="560" fill="url(#bg)"/>
+  <rect width="1600" height="560" fill="url(#grid)"/>
+  <circle cx="1360" cy="120" r="220" fill="#ffffff" fill-opacity="0.05"/>
+  <circle cx="240" cy="470" r="180" fill="#ffffff" fill-opacity="0.04"/>
+  <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="2" fill="none">
+    <path d="M 980 420 L 1060 340 L 1140 380 L 1220 260 L 1300 300 L 1400 180"/>
+    <path d="M 980 460 L 1080 420 L 1180 440 L 1280 360 L 1400 390"/>
+  </g>
+  <text x="800" y="300" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="62" font-weight="700" fill="#ffffff" letter-spacing="8">劳动创造价值 · 技术赋能劳动</text>
+  <text x="800" y="370" text-anchor="middle" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="26" fill="#e8f0f7" letter-spacing="4">张雨航的劳动纪实博客</text>
+</svg>
